@@ -53,6 +53,8 @@
   .data-table td.metric { font-family: 'Lexend', sans-serif; font-weight: 500; font-size: 14px; }
   .data-table td.num { font-variant-numeric: tabular-nums; text-align: right; }
   .data-table td.client-col { background: rgba(241, 78, 19, 0.05); font-weight: 500; color: var(--wb); }
+  .data-table td.cell-best { background: rgba(59, 122, 87, 0.10); color: var(--gn); font-weight: 600; }
+  .data-table td.client-col.cell-best { background: rgba(59, 122, 87, 0.12); }
   .subhead { font-family: 'Lexend', sans-serif; font-size: 11px; text-transform: uppercase; letter-spacing: 0.14em; color: var(--mu); margin: 36px 0 8px; font-weight: 600; }
 
   .logo-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: 12px 0 24px; }
@@ -168,36 +170,36 @@
   <div class="container">
     <div class="sec-eyebrow"><span class="sec-num">MODEL</span> How we think about brand</div>
     <h2 class="sec-title">A great brand is how you win.</h2>
-    <p style="font-size:17px; color:var(--wb); max-width: 660px;">Brand isn&rsquo;t just a logo. It&rsquo;s every place a customer meets you. What they see, what they hear, whether they trust it, and whether they can find you at all. Most agencies specialize in one slice, then sell that slice as the answer. We look at all six sides together, then name the one or two that matter most for you right now.</p>
+    <p style="font-size:17px; color:var(--wb); max-width: 660px;">Your brand is every possible touchpoint with customers, prospects, and everything in between. Beyond your logo and colors, it&rsquo;s your whole vibe. We like to think of it as the real estate you take up in someone&rsquo;s mind. We look at six categories, because a great brand is how you win.</p>
 
     <div style="display: flex; justify-content: center; padding: 40px 0 10px;">
       <svg viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg" style="width: 100%; max-width: 500px; height: auto;" aria-label="Six sides of brand">
-        <path d="M 183.65 90.10 A 240 240 0 0 1 416.35 90.10 L 382.42 151.32 A 170 170 0 0 0 217.58 151.32 Z" fill="#1A0005" />
-        <text x="300" y="102" text-anchor="middle" fill="#F14E13" font-family="Lexend, sans-serif" font-size="11" font-weight="700" letter-spacing="0.14em">01</text>
-        <text x="300" y="122" text-anchor="middle" fill="#F0EEEC" font-family="Lexend, sans-serif" font-size="14" font-weight="500">Your Story</text>
+        <path d="M 171.53 68.23 A 265 265 0 0 1 428.47 68.23 L 370.30 173.18 A 145 145 0 0 0 229.70 173.18 Z" fill="#1A0005" />
+        <text x="300" y="115" text-anchor="middle" fill="#F14E13" font-family="Lexend, sans-serif" font-size="11" font-weight="700" letter-spacing="0.14em">01</text>
+        <text x="300" y="138" text-anchor="middle" fill="#F0EEEC" font-family="Lexend, sans-serif" font-size="15" font-weight="500">Your Story</text>
 
-        <path d="M 423.60 94.27 A 240 240 0 0 1 539.95 295.81 L 469.97 297.03 A 170 170 0 0 0 387.55 154.28 Z" fill="#1A0005" />
-        <text x="477.53" y="192" text-anchor="middle" fill="#F14E13" font-family="Lexend, sans-serif" font-size="11" font-weight="700" letter-spacing="0.14em">02</text>
-        <text x="477.53" y="212" text-anchor="middle" fill="#F0EEEC" font-family="Lexend, sans-serif" font-size="14" font-weight="500">Your Visuals</text>
+        <path d="M 436.49 72.85 A 265 265 0 0 1 564.96 295.38 L 444.98 297.47 A 145 145 0 0 0 374.68 175.71 Z" fill="#1A0005" />
+        <text x="477.54" y="186" text-anchor="middle" fill="#F14E13" font-family="Lexend, sans-serif" font-size="11" font-weight="700" letter-spacing="0.14em">02</text>
+        <text x="477.54" y="209" text-anchor="middle" fill="#F0EEEC" font-family="Lexend, sans-serif" font-size="15" font-weight="500">Your Visuals</text>
 
-        <path d="M 539.95 304.19 A 240 240 0 0 1 423.60 505.73 L 387.55 445.72 A 170 170 0 0 0 469.97 302.97 Z" fill="#1A0005" />
-        <text x="477.53" y="397" text-anchor="middle" fill="#F14E13" font-family="Lexend, sans-serif" font-size="11" font-weight="700" letter-spacing="0.14em">03</text>
-        <text x="477.53" y="417" text-anchor="middle" fill="#F0EEEC" font-family="Lexend, sans-serif" font-size="14" font-weight="500">Website</text>
+        <path d="M 564.96 304.62 A 265 265 0 0 1 436.49 527.15 L 374.68 424.29 A 145 145 0 0 0 444.98 302.53 Z" fill="#1A0005" />
+        <text x="477.54" y="391" text-anchor="middle" fill="#F14E13" font-family="Lexend, sans-serif" font-size="11" font-weight="700" letter-spacing="0.14em">03</text>
+        <text x="477.54" y="414" text-anchor="middle" fill="#F0EEEC" font-family="Lexend, sans-serif" font-size="15" font-weight="500">Website</text>
 
-        <path d="M 416.35 509.90 A 240 240 0 0 1 183.65 509.90 L 217.58 448.68 A 170 170 0 0 0 382.42 448.68 Z" fill="#1A0005" />
-        <text x="300" y="495" text-anchor="middle" fill="#F14E13" font-family="Lexend, sans-serif" font-size="11" font-weight="700" letter-spacing="0.14em">04</text>
-        <text x="300" y="515" text-anchor="middle" fill="#F0EEEC" font-family="Lexend, sans-serif" font-size="14" font-weight="500">Reputation</text>
+        <path d="M 428.47 531.77 A 265 265 0 0 1 171.53 531.77 L 229.70 426.82 A 145 145 0 0 0 370.30 426.82 Z" fill="#1A0005" />
+        <text x="300" y="493" text-anchor="middle" fill="#F14E13" font-family="Lexend, sans-serif" font-size="11" font-weight="700" letter-spacing="0.14em">04</text>
+        <text x="300" y="516" text-anchor="middle" fill="#F0EEEC" font-family="Lexend, sans-serif" font-size="15" font-weight="500">Reputation</text>
 
-        <path d="M 176.40 505.73 A 240 240 0 0 1 60.05 304.19 L 130.03 302.97 A 170 170 0 0 0 212.45 445.72 Z" fill="#1A0005" />
-        <text x="122.47" y="397" text-anchor="middle" fill="#F14E13" font-family="Lexend, sans-serif" font-size="11" font-weight="700" letter-spacing="0.14em">05</text>
-        <text x="122.47" y="417" text-anchor="middle" fill="#F0EEEC" font-family="Lexend, sans-serif" font-size="14" font-weight="500">Findability</text>
+        <path d="M 163.51 527.15 A 265 265 0 0 1 35.04 304.62 L 155.02 302.53 A 145 145 0 0 0 225.32 424.29 Z" fill="#1A0005" />
+        <text x="122.46" y="391" text-anchor="middle" fill="#F14E13" font-family="Lexend, sans-serif" font-size="11" font-weight="700" letter-spacing="0.14em">05</text>
+        <text x="122.46" y="414" text-anchor="middle" fill="#F0EEEC" font-family="Lexend, sans-serif" font-size="15" font-weight="500">Findability</text>
 
-        <path d="M 60.05 295.81 A 240 240 0 0 1 176.40 94.27 L 212.45 154.28 A 170 170 0 0 0 130.03 297.03 Z" fill="#1A0005" />
-        <text x="122.47" y="192" text-anchor="middle" fill="#F14E13" font-family="Lexend, sans-serif" font-size="11" font-weight="700" letter-spacing="0.14em">06</text>
-        <text x="122.47" y="212" text-anchor="middle" fill="#F0EEEC" font-family="Lexend, sans-serif" font-size="14" font-weight="500">Social</text>
+        <path d="M 35.04 295.38 A 265 265 0 0 1 163.51 72.85 L 225.32 175.71 A 145 145 0 0 0 155.02 297.47 Z" fill="#1A0005" />
+        <text x="122.46" y="186" text-anchor="middle" fill="#F14E13" font-family="Lexend, sans-serif" font-size="11" font-weight="700" letter-spacing="0.14em">06</text>
+        <text x="122.46" y="209" text-anchor="middle" fill="#F0EEEC" font-family="Lexend, sans-serif" font-size="15" font-weight="500">Social</text>
 
-        <circle cx="300" cy="300" r="140" fill="#F14E13" />
-        <text x="300" y="316" text-anchor="middle" fill="#F0EEEC" font-family="Lexend, sans-serif" font-size="44" font-weight="800" letter-spacing="0.02em">BRAND</text>
+        <circle cx="300" cy="300" r="120" fill="#F14E13" />
+        <text x="300" y="316" text-anchor="middle" fill="#F0EEEC" font-family="Lexend, sans-serif" font-size="38" font-weight="800" letter-spacing="0.02em">BRAND</text>
       </svg>
     </div>
   </div>
@@ -206,15 +208,15 @@
 <section>
   <div class="container">
     <div class="sec-eyebrow"><span class="sec-num">01</span> Your Story</div>
-    <h2 class="sec-title">The story your website tells vs. the practitioner you actually are.</h2>
-    <p class="sec-stat"><em>It takes about 50 milliseconds for a website visitor to form a first impression. Your positioning gets one chance to land.</em> <span class="cite">Nielsen Norman Group</span></p>
+    <h2 class="sec-title">The story your website tells vs. the expert you actually are.</h2>
+    <p class="sec-stat"><em>It takes about 50 milliseconds for a website visitor to form a first impression.</em> <span class="cite">Nielsen Norman Group</span></p>
     <div class="sec-summary">
-      <strong>Your positioning is warm and human, but generic.</strong> &ldquo;Trusted Real Estate Partner &amp; Advisor&rdquo; would fit at least a hundred other SLC agents without a single edit. Meanwhile, three real differentiators (original neighborhood-level content, accurate-data-plus-warm-communication, personal accessibility) are either invisible on the site or hidden in testimonials.
+      <strong>You have a few real differentiators that just aren&rsquo;t surfaced enough.</strong> The site touches on them, but the bigger opportunity is to name what makes you tick and why you care, then let the whole story frame the client, not you, as the hero. You&rsquo;re not selling real estate. You&rsquo;re guiding someone through the biggest financial decision of their life. That deserves some weight.
     </div>
     <div class="sec-body">
-      <p><strong>What&rsquo;s working.</strong> The homepage voice is genuine and personal. The &ldquo;peace of mind&rdquo; framing lands emotionally. Your Instagram bio (&ldquo;accurate data and warm communication&rdquo;) is actually a sharper positioning statement than anything on your website.</p>
-      <p><strong>Where the gap is.</strong> The homepage doesn&rsquo;t tell anyone what you know that other agents don&rsquo;t. Your competitors all have distinct claims: Joel Carson leads with &ldquo;#1 in Utah&rdquo; (backed by data), Stern Team with &ldquo;Knowledge. Expertise. Teamwork.&rdquo; (backed by team size), BRRE with &ldquo;Let&rsquo;s Find Home&rdquo; (simple and human). You don&rsquo;t have a claim yet.</p>
-      <p><strong>Generic vs. specific test.</strong> Remove the name from &ldquo;I&rsquo;m dedicated to serving my clients &amp; creating lifelong friendships.&rdquo; This copy would fit any real estate agent in the metro. That&rsquo;s the generic tell.</p>
+      <p><strong>What&rsquo;s working.</strong> Your Instagram bio (&ldquo;accurate data and warm communication&rdquo;) is actually a sharper positioning statement than anything on your website. There&rsquo;s a &ldquo;peace of mind&rdquo; framing on the About section that hits the right note, but it sits far enough down the page that most first-time visitors will never see it.</p>
+      <p><strong>Where the gap is.</strong> The homepage doesn&rsquo;t tell anyone what you know that other agents don&rsquo;t. Your competitors have staked out clear positions: Joel Carson leads with &ldquo;#1 in Utah&rdquo; (backed by data), Stern Team with &ldquo;Knowledge. Expertise. Teamwork.&rdquo; (backed by team size), BRRE with &ldquo;Let&rsquo;s Find Home&rdquo; (simple and human). What you have going for you is already there, buried: peace of mind, ease, and the feeling that someone who knows their shit is in your corner during the biggest decision of your life. That&rsquo;s a claim worth leading with.</p>
+      <p><strong>Generic vs. specific test.</strong> &ldquo;Your trusted real estate partner &amp; advisor&rdquo; would fit any real estate agent in the metro. The fix isn&rsquo;t a new tagline. It&rsquo;s naming the tone and personality that&rsquo;s already there. Warm. Honest. A little playful. Somebody who&rsquo;ll go to bat for you. Once we define what the brand actually IS, the words follow easier.</p>
     </div>
   </div>
 </section>
@@ -225,7 +227,7 @@
     <h2 class="sec-title">How you look next to local peers.</h2>
     <p class="sec-stat"><em>Consistent brand presentation across every touchpoint can lift revenue by up to 33%.</em> <span class="cite">Marq / Lucidpress</span></p>
     <div class="sec-summary">
-      <strong>Your visuals are clean, modern, and forgettable.</strong> Webflow is a strong platform choice. Two competitors (BRRE, Stern) look either dated or busy. But Joel Carson leans on professional photography and personal-brand watermarks that reinforce his authority claim, and your identity doesn&rsquo;t give the viewer a reason to remember you.
+      <strong>Your logo is genuinely distinct in a category full of generic-house icons.</strong> The Webflow platform is clean and modern. But the site overall could use a little razzle-dazzle. Judging by the homepage comparison, everyone in this field is taking a different tack: some lead with expertise, some with the name, one dives straight to a search. Halcyon has room to lead with warmth. Friendly, personable, a relationship with someone who&rsquo;ll go to bat for you. The client, again, as the hero.
     </div>
 
     <div class="subhead">Logos</div>
@@ -278,7 +280,7 @@
       <div class="hero-copy-card">
         <div class="brand-tag">Bustos &amp; Reardon</div>
         <div class="headline">Let&rsquo;s Find Home.</div>
-        <div class="subline">IDX-heavy landing page. Search, buy, sell, home value.</div>
+        <div class="subline">Puts search front and center. Simple, human, and moves fast to action.</div>
       </div>
       <div class="hero-copy-card">
         <div class="brand-tag">The Stern Team</div>
@@ -293,7 +295,7 @@
     </div>
 
     <div class="sec-body">
-      <p><strong>Read.</strong> Joel Carson invested in real professional photography, and it reinforces his authority claim in every frame. Your headshot is polished but the rest is stock architecture. The visuals aren&rsquo;t bad. They just aren&rsquo;t doing brand work.</p>
+      <p><strong>Read.</strong> Joel Carson invested in real professional photography, and it reinforces his authority claim in every frame. Halcyon has one polished portrait and stock architectural photos. Higher-caliber imagery is worth investing in. It signals seriousness, and it does the brand work quietly, in every frame.</p>
     </div>
   </div>
 </section>
@@ -319,13 +321,13 @@
         <tr><td class="metric">Platform</td><td>Webflow (strong choice)</td></tr>
         <tr><td class="metric">Primary CTA</td><td>Contact form and phone (both visible)</td></tr>
         <tr><td class="metric">Home search</td><td>External redirect to christophermcgee.kw.com (splits authority)</td></tr>
-        <tr><td class="metric">Blog</td><td>6 posts, all &ldquo;Utah Housing Market Update&rdquo; with identical descriptions (copy-paste content)</td></tr>
+        <tr><td class="metric">Blog</td><td>Content is unique per post, but titles are all &ldquo;Utah Housing Market Update.&rdquo; No hook for someone to click.</td></tr>
         <tr><td class="metric">Schema markup</td><td>Basic only. No LocalBusiness or RealEstateAgent schema detected.</td></tr>
         <tr><td class="metric">Copy quality issue</td><td>Footer typo: &ldquo;HALYCON REAL ESTATE&rdquo; (misspelled)</td></tr>
       </tbody>
     </table>
     <div class="sec-body">
-      <p><strong>Read.</strong> Your platform is fine. The problem is what&rsquo;s on top of it. Unoptimized images are dragging your Largest Contentful Paint to 34 seconds on mobile, which is a real conversion drag. Duplicate blog descriptions hurt more than no blog. External home search means every serious visitor lands on Keller Williams&rsquo; domain, not yours. Four targeted fixes (image optimization, rewritten blog, native search widget, LocalBusiness schema) would unlock most of the site&rsquo;s potential without a rebuild.</p>
+      <p><strong>Read.</strong> Your platform is fine. The problem is what&rsquo;s on top of it. Unoptimized images are dragging your Largest Contentful Paint to 34 seconds on mobile, which is a real conversion drag. Your blog content is actually solid, but every headline reads the same. Give someone a reason to click: &ldquo;Real Estate Update 07/26 &mdash; Is the bubble bursting?&rdquo; External home search means every serious visitor lands on Keller Williams&rsquo; domain, not yours. Four targeted fixes (image optimization, blog titling, native search widget, LocalBusiness schema) and a few small touches to elevate the design would unlock most of the site&rsquo;s potential without a rebuild.</p>
     </div>
   </div>
 </section>
@@ -360,7 +362,7 @@
           <td class="metric">Review Count</td>
           <td class="num client-col">22</td>
           <td class="num">1,260</td>
-          <td class="num">1,969</td>
+          <td class="num cell-best">1,969</td>
           <td class="num">169</td>
         </tr>
         <tr>
@@ -375,12 +377,12 @@
           <td class="num client-col">Unattributed</td>
           <td class="num">Named clients</td>
           <td class="num">Named clients</td>
-          <td class="num">Named + photos</td>
+          <td class="num cell-best">Named + photos</td>
         </tr>
       </tbody>
     </table>
     <div class="sec-body">
-      <p><strong>Read.</strong> Every real estate agent has a review problem, or they&rsquo;ve solved it. You&rsquo;re in the group that hasn&rsquo;t solved it yet. Systematize the ask at closing, follow up with a text link, and this gets to 100+ within 12 to 18 months. And because AI engines lean heavily on review signals when they recommend a local agent, this is your AI-search fix at the same time.</p>
+      <p><strong>Read.</strong> Systematize the ask at closing, follow up with a text link, and this gets to 100+ within 12 to 18 months. Because AI engines lean heavily on review signals for local recommendations, this fixes two sections at once.</p>
     </div>
   </div>
 </section>
@@ -391,7 +393,7 @@
     <h2 class="sec-title">Can they find you when they&rsquo;re looking?</h2>
     <p class="sec-stat"><em>48% of US Google searches now include an AI-generated summary. Up from 6.49% just 15 months ago. Traditional search and AI search aren&rsquo;t two futures, they&rsquo;re the same present.</em> <span class="cite">BrightEdge Generative Parser, Feb 2026</span></p>
     <div class="sec-summary">
-      <strong>You&rsquo;re not in the game on either side.</strong> Zero organic traffic. Two ranking keywords. Authority Score 2 with SEMrush explicitly flagging &ldquo;lacks organic.&rdquo; Meanwhile, Joel Carson has 58 pages being cited by AI engines despite setting his homepage to noindex. The pattern here is unambiguous: content that answers gets cited. Content that copy-pastes doesn&rsquo;t.
+      <strong>Visibility and traffic could use work.</strong> Zero organic traffic. Two ranking keywords. Authority Score 2 with SEMrush flagging &ldquo;lacks organic.&rdquo; Meanwhile Joel Carson has 58 pages being cited by AI engines despite setting his homepage to noindex. The pattern is that his interior content (neighborhood guides, market reports, Q&amp;A pages) is doing the work.
     </div>
 
     <div class="subhead">Traditional search</div>
@@ -411,12 +413,12 @@
           <td class="num client-col">2</td>
           <td class="num">13</td>
           <td class="num">17</td>
-          <td class="num">20</td>
+          <td class="num cell-best">20</td>
         </tr>
         <tr>
           <td class="metric">Organic Traffic / mo</td>
           <td class="num client-col">0</td>
-          <td class="num">1,000</td>
+          <td class="num cell-best">1,000</td>
           <td class="num">492</td>
           <td class="num">484</td>
         </tr>
@@ -425,7 +427,7 @@
           <td class="num client-col">2</td>
           <td class="num">87</td>
           <td class="num">388</td>
-          <td class="num">682</td>
+          <td class="num cell-best">682</td>
         </tr>
       </tbody>
     </table>
@@ -446,14 +448,14 @@
           <td class="metric">AI Visibility Score</td>
           <td class="num client-col">14</td>
           <td class="num">14</td>
-          <td class="num">20</td>
+          <td class="num cell-best">20</td>
           <td class="num">14</td>
         </tr>
         <tr>
           <td class="metric">Total AI Mentions</td>
           <td class="num client-col">1</td>
           <td class="num">8</td>
-          <td class="num">17</td>
+          <td class="num cell-best">17</td>
           <td class="num">8</td>
         </tr>
         <tr>
@@ -461,7 +463,7 @@
           <td class="num client-col">4</td>
           <td class="num">0</td>
           <td class="num">14</td>
-          <td class="num">58</td>
+          <td class="num cell-best">58</td>
         </tr>
       </tbody>
     </table>
@@ -472,7 +474,7 @@
     </div>
 
     <div class="sec-body">
-      <p><strong>Read.</strong> The pattern is clear. Joel Carson leads on AI citations despite technically opting his homepage out of Google entirely. His interior content (neighborhood guides, market reports, Q&amp;A pages) does all the work. Your blog has six identical Housing Market Update posts. That&rsquo;s the fix, and it&rsquo;s not incremental. It&rsquo;s the whole difference between showing up in an AI answer and not.</p>
+      <p><strong>Read.</strong> Joel Carson leads on AI citations despite technically opting his homepage out of Google entirely. His interior content does all the work. Specific, answer-shaped content is the fix, alongside the review growth from the section above.</p>
     </div>
   </div>
 </section>
@@ -501,18 +503,18 @@
           <td class="num client-col">412</td>
           <td class="num">1,028</td>
           <td class="num">1,818</td>
-          <td class="num">265,000</td>
+          <td class="num cell-best">265,000</td>
         </tr>
         <tr>
           <td class="metric">Posts</td>
           <td class="num client-col">435</td>
           <td class="num">1,399</td>
           <td class="num">2,410</td>
-          <td class="num">4,460</td>
+          <td class="num cell-best">4,460</td>
         </tr>
         <tr>
           <td class="metric">Content type</td>
-          <td class="num client-col">Original SLC content</td>
+          <td class="num client-col cell-best">Original SLC content</td>
           <td class="num">Listings + open houses</td>
           <td class="num">Team + listings</td>
           <td class="num">Listings + personal</td>
@@ -522,7 +524,7 @@
           <td class="num client-col">No</td>
           <td class="num">No</td>
           <td class="num">No</td>
-          <td class="num">Yes</td>
+          <td class="num cell-best">Yes</td>
         </tr>
       </tbody>
     </table>
@@ -548,7 +550,7 @@
     </div>
 
     <div class="sec-body">
-      <p><strong>Read.</strong> Halcyon&rsquo;s grid stands out because it&rsquo;s the only one doing original, non-listing content about SLC. Everyone else defaults to product photos. But the numbers say people aren&rsquo;t finding it. That&rsquo;s a distribution problem, not a content problem. Reels, thoughtful tagging, and a content-to-web pipeline (post &rarr; blog article &rarr; newsletter) would put a lot more return on the work you&rsquo;re already doing.</p>
+      <p><strong>Read.</strong> Halcyon&rsquo;s grid stands out because it&rsquo;s the only one making original, non-listing content about SLC. Everyone else defaults to property photos. But the numbers say people aren&rsquo;t finding it. That&rsquo;s a distribution problem, not a content problem. Your YouTube channel is also doing real work (Moving to Utah, neighborhood comparisons, market updates, 200+ views per video) and most of that content can double as Reels, Shorts, and long-form blog posts. A content-to-web pipeline (YouTube long-form &rarr; Reels &rarr; blog post &rarr; newsletter) would put a lot more return on the work you&rsquo;re already doing.</p>
     </div>
   </div>
 </section>
@@ -635,23 +637,23 @@
         <div class="rec-body">
           <div class="rec-tag">Highest leverage &middot; Start now</div>
           <h4>Systematize review generation.</h4>
-          <p>22 to 100+ is not a marketing problem. It&rsquo;s a system problem. Every closing gets a personal ask and a text link. That single change closes the gap on Joel Carson within 12 months and puts you in the same conversation as BRRE by year two. Because reviews carry heavy weight in both local search and AI answer engines, this move fixes two sections at once.</p>
+          <p>Reviews carry heavy weight in local pack rankings, AI answer engine citations, and the trust check a referred prospect makes before they call. In a category where every serious agent has 5.0 stars, review volume is what separates you. 22 to 100+ is not a marketing problem. It&rsquo;s a system problem. Every closing gets a personal ask and a text link. That single change makes every other move on this page work harder.</p>
         </div>
       </div>
       <div class="rec-item">
         <div class="rec-num">02</div>
         <div class="rec-body">
           <div class="rec-tag">Foundation move &middot; Next</div>
-          <h4>Sharpen the story. Fix the site you already have.</h4>
-          <p>Webflow is a strong platform. You don&rsquo;t need a rebuild. You need a brand foundation that names a specific position (not &ldquo;trusted partner&rdquo;), then a targeted site refresh that fixes the highest-cost issues: image performance (currently pulling Lighthouse to a 34), the duplicate blog, the off-site home search, and missing schema. Same site, sharper story, real technical fundamentals.</p>
+          <h4>Refresh the brand. Level up the site.</h4>
+          <p>Not a full teardown. Your platform and logo are solid. But a brand foundation that names your position, tone, and personality (warm, honest, in-your-corner) plus a site refresh that lifts the visuals, fixes the performance issues, and gives someone a reason to click your blog will level up how you show up. Same site, sharper story, real technical fundamentals.</p>
         </div>
       </div>
       <div class="rec-item">
         <div class="rec-num">03</div>
         <div class="rec-body">
-          <div class="rec-tag">Growth engine &middot; 60 to 90 days</div>
-          <h4>Turn what&rsquo;s working on Instagram into what wins on Google.</h4>
-          <p>The content you&rsquo;re making about SLC neighborhoods, housing costs, and city life is already differentiated. It just isn&rsquo;t showing up anywhere Google or ChatGPT can find it. A content-to-web pipeline (post an IG piece, publish a longer version as a blog article, syndicate to the newsletter) turns the same effort into three surfaces of visibility instead of one. Layer in targeted paid ads during the ramp so leads keep coming while organic catches up.</p>
+          <div class="rec-tag">Growth engine &middot; The real win</div>
+          <h4>Turn your network into a system.</h4>
+          <p>Real estate is a referral business. Most people call someone they know or ask for a recommendation before they Google. What matters is staying top-of-mind with the people already in your orbit. A CRM that manages your contact list, regular check-ins that don&rsquo;t feel like sales, mailers, a monthly market update newsletter to your entire sphere. Your YouTube and IG content becomes newsletter content. Your reviews become referral proof. Chasing SEO and paid ads is a competitive fight for cold traffic when your warm audience is where the leverage is.</p>
         </div>
       </div>
     </div>
@@ -670,24 +672,24 @@
       <tbody>
         <tr class="phase-row"><td colspan="2">Foundation (one-time)</td></tr>
         <tr>
-          <td class="item">Brand foundation (positioning, messaging, voice)</td>
+          <td class="item">Brand refresh (positioning, tone, messaging, visual system)</td>
           <td class="price">$X,XXX</td>
         </tr>
         <tr>
-          <td class="item">Website refresh (blog rebuild, native search, schema, copy)</td>
+          <td class="item">Website refresh (performance, blog, search, schema, design touches)</td>
           <td class="price">$X,XXX</td>
         </tr>
         <tr>
-          <td class="item">Reviews system setup (ask sequence, GBP optimization)</td>
+          <td class="item">Reviews system and CRM setup (ask sequence, contact sphere, automation)</td>
           <td class="price">$X,XXX</td>
         </tr>
         <tr class="phase-row"><td colspan="2">Growth (recurring)</td></tr>
         <tr>
-          <td class="item">Local SEO retainer (reviews, GBP, citations, content pipeline)</td>
+          <td class="item">Network touch program (monthly newsletter, market updates, mailers)</td>
           <td class="price">$XXX / mo</td>
         </tr>
         <tr>
-          <td class="item">Google Search Ads management</td>
+          <td class="item">Content distribution (YouTube to Reels to blog pipeline)</td>
           <td class="price">$XXX / mo</td>
         </tr>
         <tr>
