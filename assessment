@@ -329,7 +329,7 @@
     <h2 class="sec-title">Well-built platform, underused.</h2>
     <p class="sec-stat"><em>53% of mobile visitors abandon a site that takes longer than three seconds to load. Speed is table stakes.</em> <span class="cite">Google / DoubleClick</span></p>
     <div class="sec-summary">
-      <strong>You&rsquo;re on Webflow, which is a strong platform choice with real headroom.</strong> But the mobile Lighthouse score is 34 out of 100, largely because images load unoptimized and Largest Contentful Paint hits 34 seconds. On top of that, the blog is copy-paste content, the home search sends visitors off to KW&rsquo;s domain instead of yours, and the schema isn&rsquo;t doing local visibility work. This site can do a lot more without a full rebuild.
+      <strong>You&rsquo;re on Webflow, which is a strong platform choice with real headroom.</strong> But the mobile Lighthouse score is 34 out of 100, largely because images load unoptimized and Largest Contentful Paint hits 34 seconds. On top of that, the schema isn&rsquo;t doing local visibility work. This site can do a lot more.
     </div>
     <div class="lighthouse-block">
       <div class="tag">Google Lighthouse &middot; Mobile</div>
